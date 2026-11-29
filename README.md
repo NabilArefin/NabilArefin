@@ -16,11 +16,11 @@
 
 ## 🚀 About Me
 
-- 🎓 B.Sc. in Computer Science & Engineering (CSE), **East West University**
-- 💻 Building modern web projects
-- 🎨 Love clean & cinematic UI
-- ⚡ Exploring full-stack development
-- 📚 Always learning new tech
+- 🎓 Pursuing a **B.Sc. in Computer Science & Engineering (CSE)** at **East West University**
+- 💻 Building modern, responsive web experiences from concept to deployment
+- 🎨 Drawn to clean, minimal, and cinematic interfaces with thoughtful details
+- ⚡ Constantly exploring full-stack development, tools, and best practices
+- 📚 Always learning something new — one project at a time
 
 ---
 
@@ -30,11 +30,16 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,java,js,react,nextjs,html,css,git,vscode" />
 </p>
 
+**Languages:** C · C++ · Java · JavaScript  
+**Frameworks & Tools:** React · Next.js · HTML · CSS · Git · VS Code
+
 ---
 
 ## 🌐 Connect
 
-📧 arefin.nabil.988@gmail.com
+- 📧 **Email:** [arefin.nabil.988@gmail.com](mailto:arefin.nabil.988@gmail.com)
+
+I'm always open to chatting about web development, design, or a good project idea.
 
 ---
 
